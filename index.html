@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política Nacional de Calidad en Salud 2026-2035 | Curso interactivo</title>
+<meta name="description" content="Curso interactivo para verificadores de calidad en salud sobre la Política Nacional de Calidad en Salud 2026-2035 y la Resolución 1058 de 2026.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%2250%22 fill=%22%23009245%22/><rect y=%2250%22 width=%22100%22 height=%2250%22 fill=%22%23ffffff%22/></svg>">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de capítulos" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="brand">
+    <div class="brand-flag" aria-hidden="true"><span></span><span></span></div>
+    <div class="brand-text">
+      <strong>Política Nacional de Calidad en Salud</strong>
+      <small>2026&ndash;2035 &middot; Curso interactivo para el sector salud de Antioquia</small>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button id="searchToggle" class="icon-btn" aria-label="Buscar en el glosario" title="Buscar en el glosario">🔍</button>
+    <div class="progress-pill" id="globalProgress" title="Tu avance en el curso">
+      <svg viewBox="0 0 36 36" class="progress-ring">
+        <path class="ring-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+        <path class="ring-fill" id="ringFill" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+      </svg>
+      <span id="progressLabel">0%</span>
+    </div>
+  </div>
+</header>
+
+<div class="search-panel" id="searchPanel" hidden>
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Buscar una definición, sigla o término (ej. RIIS, APS, humanización)...">
+    <button id="searchClose" class="icon-btn" aria-label="Cerrar buscador">✕</button>
+  </div>
+  <div id="searchResults" class="search-results"></div>
+</div>
+
+<div class="app-shell">
+  <nav class="sidebar" id="sidebar" aria-label="Capítulos del curso">
+    <div class="sidebar-scroll" id="chapterNav"></div>
+    <div class="sidebar-footer">
+      <button class="btn-ghost small" id="resetProgress">↺ Reiniciar mi avance</button>
+    </div>
+  </nav>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <main id="main-content" class="content">
+    <div id="chapterContent"></div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Fuente única del contenido:</strong> Documento técnico "Política Nacional de Calidad en Salud 2026&ndash;2035: Calidad en salud, cuidado integral para una vida saludable" (Oficina de Calidad, Ministerio de Salud y Protección Social, mayo 2026) y Resolución N.º 1058 de 2026 del MSPS. Este curso no añade contenido normativo distinto al de dichos documentos.</p>
+  <p>Elaborado como herramienta de apropiación social del conocimiento para verificadores de calidad, entes territoriales, EPS, IPS y talento humano en salud. Libre de compartir.</p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="content.js"></script>
+<script src="chapters.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
